@@ -1,1 +1,1 @@
-![BreakOut - UML Class Diagram](http://imgur.com/tI0TQxN)
+![BreakOut - UML Class Diagram](http://i.imgur.com/tI0TQxN.jpg?1)
