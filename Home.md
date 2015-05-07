@@ -8,4 +8,6 @@ The game could easily be developed further.
 - There are currently only one level, which is respawned over and over again. It would be very simple to make the levels different from each other, but we did not find it necessary. 
 - A menu could be implemented, giving the user various options. 
 
+## UML Diagram
+Below is a diagram showing the structure of our game (drag the image to a new tab to see it in a larger format)
 ![BreakOut - UML Class Diagram](http://i.imgur.com/38xDe7u.png)
