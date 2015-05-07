@@ -1,9 +1,9 @@
-# Controls:
+## Controls:
 - Use the mouse position to move the paddle
 - Click the left mouse button to release the ball from the paddle
 - Click the left mouse button to re-initialize the game on Game Over.
 
-# Rules/Gameplay:
+## Rules/Gameplay:
 - Destroy the bricks with the ball
 - You get 50 points for each block you destroy
 - When all blocks are destroyed they will respawn, and you have reached the next level
